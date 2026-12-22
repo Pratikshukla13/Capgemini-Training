@@ -1,8 +1,21 @@
-target/
+# Compiled Java files
 *.class
+out/
+
+# Notepad++ backup and temp files
+nppBackup/
+*.bak
+*.swp
+*.tmp
+*~
+
+# Logs and environment
 *.log
+.env
+
+# Editor / OS files
+.vscode/
 .idea/
 *.iml
-.vscode/
-.env
 .DS_Store
+Thumbs.db
