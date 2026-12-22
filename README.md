@@ -12,5 +12,5 @@ Daily practice and assignments from the Capgemini training.
 
 | Date | Branch | Work done | Issues faced |
 | --- | --- | --- | --- |
-| 22-12-2026 | dev | Initialized repository and empty Maven project skeleton | None |
-| 22-12-2026 | dev | Removed pom.xml and updated .gitignore for Notepad++ plain Java setup | None |
+| 22-12-2026 | dev | Initialized repository and empty Java project skeleton | None |
+| 22-12-2026 | feature/programming-element | Added Level 1 Java practice programs | None |
